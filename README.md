@@ -45,11 +45,6 @@ This project was developed in collaboration by:
 - YOLO
 - OpenCV
 - TensorFlow
-- Flask *(Replace if another framework was used.)*
-
-### Database
-
-- MySQL
 
 ### Development Tools
 
